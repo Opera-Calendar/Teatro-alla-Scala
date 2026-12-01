@@ -86,7 +86,7 @@ def find_seasons(session=requests, now=None):
     for year in starts:
         try: markup = fetch(season_url(year),session)
         except requests.HTTPError as e:
-            if e.response is not None and e.response.status_code in (404,410) and year>2026:
+            if e.response is not None and e.response.status_code in (404,410,520) and year>2026:
                 continue  # A future season has simply not been announced yet.
             raise
         result.append((year,markup))

@@ -1,4 +1,4 @@
-!/usr/bin/env python3
+#!/usr/bin/env python3
 """Unofficial Teatro alla Scala calendar generator.
 
 Uses only the official public Scala website. Preserves previous deployed calendars
